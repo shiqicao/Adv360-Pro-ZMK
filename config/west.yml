@@ -6,8 +6,8 @@ manifest:
       url-base: https://github.com/refil
   projects:
     - name: zmk
-      remote: refil
-      revision: adv360-z3.5-2
+      url: https://github.com/shiqicao/adv360-clique-zmk
+      revision: bcd2d72b3fe5c0a17f812af5964207c843530112
       import: app/west.yml
     - name: position-trigger
       url: https://github.com/ReFil/refil-zmk-behaviour-modules
