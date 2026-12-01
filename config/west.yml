@@ -7,7 +7,7 @@ manifest:
   projects:
     - name: zmk
       url: https://github.com/shiqicao/adv360-clique-zmk
-      revision: bcd2d72b3fe5c0a17f812af5964207c843530112
+      revision: 495f12f622adfab4c9f045d1f44f8aa7b67a1e79
       import: app/west.yml
     - name: position-trigger
       url: https://github.com/ReFil/refil-zmk-behaviour-modules
